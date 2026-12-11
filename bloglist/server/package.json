@@ -1,0 +1,23 @@
+{
+    "name": "bloglist-backend",
+    "version": "0.0.1",
+    "main": "index.js",
+    "scripts": {
+        "start": "cross-env NODE_ENV=production PORT=3001 node index.js",
+        "start:test": "cross-env NODE_ENV=test PORT=3001 node --watch index.js",
+        "dev": "cross-env NODE_ENV=development PORT=3001 node --watch index.js",
+        "test": "cross-env NODE_ENV=test PORT=3001 node --test"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "bcrypt": "^6.0.0",
+        "cross-env": "^7.0.3",
+        "dotenv": "^16.4.7",
+        "express": "^5.0.0",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^8.12.1",
+        "supertest": "^7.1.0"
+    }
+}
